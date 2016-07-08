@@ -35,9 +35,13 @@ Every scenario is created with a sample world class called MyWorld. First, let's
 
 [[myworld-code.png]]
 
-For now, we don't need to understand everything that's going on there. We are interested ìn `super(600, 400, 1);`. That statement initializes a MyWorld object with its dimensions. The first number tells how wide the world will be, the second one how tall, and the third the height and witdh in pixels of a single cell. Currently, it creates a 600-cell wide, 400-cell tall world, with 1x1 cells. Change the third value to 60 (to match the size of the cell.png image), and the other two to something that fits your screen. Here, we'll use `super(8, 8, 60);`.
+For now, we don't need to understand everything that's going on there. We are interested ìn `super(600, 400, 1);`. That statement initializes a MyWorld object with its dimensions. The first number tells how wide the world will be, the second one how tall, and the third the height and witdh in pixels of a single cell. Currently, it creates a 600-cell wide, 400-cell tall world, with 1x1 cells. Change the third value to 60 (to match the size of the cell.png image), and the other two to something that fits your screen.
 
+|Exercise
+|:-|
+|Try different world sizes. What happens if you use zero or a negative number?
 
+The rest of the tutorial will use an 8 by 8 world, but you can use other sizes.
 
 ## Creating the Rat class
 
@@ -45,7 +49,11 @@ Right-click *Actor*, then click *New subclass...*. Type **Rat** in the *New clas
 
 [[creating-rat-class.png]]
 
-Before starting to code the rat, let's learn some interface controls. To add an *object* of the Rat *class*, right click Rat in the class diagram, click *new Rat()*, and then click somewhere on the world. You can add as many as you want, even on top of already existing objects. To reposition an actor, simply click and drag it.
+Before starting to code the rat, let's learn some interface controls. To add an *object* of the Rat *class*, right click Rat in the class diagram, click *new Rat()*, and then click somewhere on the world. You can add as many as you want, even on top of already existing objects. To reposition an actor, simply click and drag it. You'll note that objects are always aligned to the grid. You can't have an object occupy only half of a cell.
+
+|Exercise
+|:-|
+|What happens if we change the cell size in the super(...) statement? Try halving or doubling it.|
 
 If you right-click a rat and hover your mouse over *inherited from Actor*, you'll see a list of *methods* that all actors can use. The `void move(int)` makes the actor move foward. Clicking that option will pop up the following screen:
 
