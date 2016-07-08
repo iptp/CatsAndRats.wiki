@@ -58,4 +58,6 @@ If you right-click a rat and hover your mouse over *inherited from Actor*, you'l
 The `move()` method takes an integer as parameter: the number of cells it will move. A negative value, such as -1, will make it move backwards.
 Let's make the rat move up and down. You can use `turn()` to rotate the rack clockwise. Greenfoot uses degrees (not radians), so 360 is a complete turn.
 
-[[github.com/iptp/CatsAndRats/wiki/images/rotation.gif]]
+[[https://raw.githubusercontent.com/iptp/CatsAndRats/master/images/cat.png]]
+[[https://raw.githubusercontent.com/iptp/CatsAndRats.wiki/master/images/cat.png]]
+[[https://github.com/iptp/CatsAndRats/wiki/images/rotation.gif]]
