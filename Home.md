@@ -1,3 +1,7 @@
+
+**TODO** fix figures, add subtitles
+**TODO** maybe add numbering to examples and figures
+
 ## Objective
 
 ![](screenshot.png)
@@ -31,7 +35,7 @@ A **class** is a "blueprint" of an entity in our system. For instance, the Rat c
 
 ## Modifying the sample world
 
-Every scenario is created with a sample world class called MyWorld. First, let's change its background image. Right-click *MyWorld* on the class diagram, then click *Set image...* and choose *cell.png* from *Scenario images*. You'll notice that the cell grid doesn't fit properly in the world. That's because the cell image is 60 pixels tall, and the world's height (400) is not divisible by 60. To change the world's dimensions, double-click *MyWorld*
+Every newly-created scenario has a class called MyWorld. First, let's change its background image. Right-click *MyWorld* on the class diagram, then click *Set image...* and choose *cell.png* from *Scenario images*. You'll notice that the cell grid doesn't fit properly in the world. That's because the cell image is 60 pixels tall, and the world's height (400) is not divisible by 60. To change the world's dimensions, double-click *MyWorld*
 
 ![](myworld-code.png)
 
@@ -41,7 +45,7 @@ For now, we don't need to understand everything that's going on there. We are in
 |:---|
 | Try different world sizes. What happens if you use zero or a negative number?
 
-The rest of the tutorial will use an 8 by 8 world, but you can use a different size if you wish.
+The rest of the tutorial will use an 6 by 6 world, but you can use a different size if you wish.
 
 ## Creating the Rat class
 
@@ -60,4 +64,60 @@ Let's make the rat move up and down. You can use `turn()` to rotate the rack clo
 
 > ![](https://github.com/iptp/CatsAndRats/wiki/images/rotation.gif)
 >
-> **Figure**: a full rotation with the angle being displayed
+> **Figure**: a full rotation with the angle on the top-left.
+
+There are two other angle-related method, `setRotation()` and `getRotation`(). The first one allows us to set the rotation to a specific value. The latter *returns* the actor's current rotation.
+
+![](method-return.png)
+
+Calling the `getRotation()` method creates a dialog that tells us the return *type* (an **int**eger) and the return value (within the white rectangle).
+Another method we are going to use is `isAtEdge()`, that tells us if the actor's cell touches the world boundary or not. It returns a **boolean** value, that can be either **true** or **false**.
+
+> ![](is-at-edge.png)
+>
+> **Figure**: the cells where isAtEdge() returns true.
+
+
+## Making the rat act
+
+Double-click the Rat class. Like in the **MyWorld** class, Greenfoot has generates some dummy code. There are lots of things here, the unimportantant ones will be explained shortly.
+
+`import greenfoot.*;`
+This statement allows us to use all of Greenfoot's classes within this file
+
+`// (World, Actor, GreenfootImage, Greenfoot and MouseInfo)`
+This is a comment. It has no effect on the program and is meant for the person who's reading the comment.
+
+```java
+/**
+ * Write a description of class aw here.
+ * 
+ * @author (your name) 
+ * @version (a version number or a date)
+ */
+```
+This is a comment block used for generating documentation.
+
+
+```java
+class Rat extends Actor
+{
+
+}
+```
+The declaration of the Rat class. The `extends Actor` part is what allows us to place actors in the world, and call methods such as `move()` and `turn()`.
+
+```java
+void act
+{
+
+}
+```
+This is the `act()` method. This method is called if we press the *Act* button on the execution controls, and is called many times per second if we press the *Play* button. To make the rat move by itself, we call the `move()` method there:
+
+```java
+void act
+{
+	move(1);
+}
+```
