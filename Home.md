@@ -1,6 +1,6 @@
 ## Objective
 
-![screenshot.png]
+![](screenshot.png)
 
 Throughout this tutorial, we will create a cat-and-mouse simulation scenario that demonstrates the basic concepts of the Greenfoot framework.
 
@@ -18,7 +18,7 @@ Throughout this tutorial, we will create a cat-and-mouse simulation scenario tha
 
 Go to *Scenario* > *New Java Scenario...*, then choose where you want to create the scenario (for instance, in the My Documents folder), name it **CatsAndRats** and press *Create*. A folder with the same name will be created on the destination you chose. Now, download the (assets)[TODO] and place them directly into the *CatsAndRats/images* folder.
 
-![first-screen.png]
+![](first-screen.png)
 
 Here we can see the three main elements of the Greenfoot interface:
 * The **world**, where we are going to place actors
@@ -33,7 +33,7 @@ A **class** is a "blueprint" of an entity in our system. For instance, the Rat c
 
 Every scenario is created with a sample world class called MyWorld. First, let's change its background image. Right-click *MyWorld* on the class diagram, then click *Set image...* and choose *cell.png* from *Scenario images*. You'll notice that the cell grid doesn't fit properly in the world. That's because the cell image is 60 pixels tall, and the world's height (400) is not divisible by 60. To change the world's dimensions, double-click *MyWorld*
 
-![myworld-code.png]
+![](myworld-code.png)
 
 For now, we don't need to understand everything that's going on there. We are interested ìn `super(600, 400, 1);`. That statement initializes a MyWorld object with its dimensions. The first number tells how wide the world will be, the second one how tall, and the third the height and witdh in pixels of a single cell. Currently, it creates a 600-cell wide, 400-cell tall world, with 1x1 cells. Change the third value to 60 (to match the size of the cell.png image), and the other two to something that fits your screen.
 
@@ -47,7 +47,7 @@ The rest of the tutorial will use an 8 by 8 world, but you can use a different s
 
 Right-click *Actor*, then click *New subclass...*. Type **Rat** in the *New class name* field, and choose the rat.png image.
 
-![creating-rat-class.png]
+![](creating-rat-class.png)
 
 Before starting to code the rat, let's learn some interface controls. To add an *object* of the Rat *class*, right click Rat in the class diagram, click *new Rat()*, and then click somewhere on the world. You can add as many as you want, even on top of already existing objects. To reposition an actor, simply click and drag it. Note that objects are always aligned to the grid. You an object can't occupy only half of a cell.
 
@@ -58,5 +58,5 @@ If you right-click a rat and hover your mouse over *inherited from Actor*, you'l
 The `move()` method takes an integer as parameter: the number of cells it will move. A negative value, such as -1, will make it move backwards.
 Let's make the rat move up and down. You can use `turn()` to rotate the rack clockwise. Greenfoot uses degrees (not radians), so 360 is a complete turn.
 
-> ![https://github.com/iptp/CatsAndRats/wiki/images/rotation.gif]
+> ![](https://github.com/iptp/CatsAndRats/wiki/images/rotation.gif)
 > **Figure**: some rotations and their corresponding angles
