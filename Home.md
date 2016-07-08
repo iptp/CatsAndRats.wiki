@@ -4,19 +4,19 @@
 
 Throughout this tutorial, we will create a cat-and-mouse simulation scenario that demonstrates the basic concepts of the Greenfoot framework.
 
-TODO (features that will be implemented)
+**TODO** (features that will be implemented)
 
 
 
 ## Downloading Greenfoot
 
-TODO
+**TODO**
 
 
 
 ## Creating your first scenario
 
-Go to *Scenario* > *New Java Scenario...*, then choose where you want to create the scenario (for instance, in the My Documents folders), name it **CatsAndRats** and press *Create*. A folder with the same name will be created on the destination you chose just before. Now, download the (assets)[TODO] and place them directly into the *CatsAndRats/images* folder.
+Go to *Scenario* > *New Java Scenario...*, then choose where you want to create the scenario (for instance, in the My Documents folder), name it **CatsAndRats** and press *Create*. A folder with the same name will be created on the destination you chose. Now, download the (assets)[TODO] and place them directly into the *CatsAndRats/images* folder.
 
 [[first-screen.png]]
 
@@ -31,7 +31,7 @@ A **class** is a "blueprint" of an entity in our system. For instance, the Rat c
 
 ## Modifying the sample world
 
-Every scenario is created with a sample world class called MyWorld. First, let's change its background image. Right-click *MyWorld* on the class diagram, then click *Set image...* and choose *cell.png* from *Scenario images*. You'll notice that the cell grid doesn't fit properly in the world. That's because the cell image is 60 pixels tall, and the world's height (400) is not divisible by 60. To change the world's dimensions, right-click *MyWorld* again and click *Open editor*.
+Every scenario is created with a sample world class called MyWorld. First, let's change its background image. Right-click *MyWorld* on the class diagram, then click *Set image...* and choose *cell.png* from *Scenario images*. You'll notice that the cell grid doesn't fit properly in the world. That's because the cell image is 60 pixels tall, and the world's height (400) is not divisible by 60. To change the world's dimensions, double-click *MyWorld*
 
 [[myworld-code.png]]
 
@@ -41,7 +41,7 @@ For now, we don't need to understand everything that's going on there. We are in
 |:---|
 | Try different world sizes. What happens if you use zero or a negative number?
 
-The rest of the tutorial will use an 8 by 8 world, but you can use other sizes.
+The rest of the tutorial will use an 8 by 8 world, but you can use a different size if you wish.
 
 ## Creating the Rat class
 
@@ -49,15 +49,13 @@ Right-click *Actor*, then click *New subclass...*. Type **Rat** in the *New clas
 
 [[creating-rat-class.png]]
 
-Before starting to code the rat, let's learn some interface controls. To add an *object* of the Rat *class*, right click Rat in the class diagram, click *new Rat()*, and then click somewhere on the world. You can add as many as you want, even on top of already existing objects. To reposition an actor, simply click and drag it. You'll note that objects are always aligned to the grid. You can't have an object occupy only half of a cell.
-
-|Exercise
-|:-|
-|What happens if we change the cell size in the super(...) statement? Try halving or doubling it.|
+Before starting to code the rat, let's learn some interface controls. To add an *object* of the Rat *class*, right click Rat in the class diagram, click *new Rat()*, and then click somewhere on the world. You can add as many as you want, even on top of already existing objects. To reposition an actor, simply click and drag it. Note that objects are always aligned to the grid. You an object can't occupy only half of a cell.
 
 If you right-click a rat and hover your mouse over *inherited from Actor*, you'll see a list of *methods* that all actors can use. The `void move(int)` makes the actor move foward. Clicking that option will pop up the following screen:
 
-[[method-dialog.png]]
+[[method-dropdown-and-dialog.png]]
 
 The `move()` method takes an integer as parameter: the number of cells it will move. A negative value, such as -1, will make it move backwards.
 Let's make the rat move up and down. You can use `turn()` to rotate the rack clockwise. Greenfoot uses degrees (not radians), so 360 is a complete turn.
+
+[[github.com/iptp/CatsAndRats/wiki/images/rotation.gif]]
