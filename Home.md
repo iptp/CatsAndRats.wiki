@@ -82,10 +82,14 @@ Another method we are going to use is `isAtEdge()`, that tells us if the actor's
 
 Double-click the Rat class. Like in the **MyWorld** class, Greenfoot has generates some dummy code. There are lots of things here, the unimportantant ones will be explained shortly.
 
-`import greenfoot.*;`
+```java
+import greenfoot.*;
+```
 This statement allows us to use all of Greenfoot's classes within this file
 
-`// (World, Actor, GreenfootImage, Greenfoot and MouseInfo)`
+```java
+// (World, Actor, GreenfootImage, Greenfoot and MouseInfo)`
+```
 This is a comment. It has no effect on the program and is meant for the person who's reading the comment.
 
 ```java
