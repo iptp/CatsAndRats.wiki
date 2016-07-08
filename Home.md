@@ -53,10 +53,11 @@ Before starting to code the rat, let's learn some interface controls. To add an 
 
 If you right-click a rat and hover your mouse over *inherited from Actor*, you'll see a list of *methods* that all actors can use. The `void move(int)` makes the actor move foward. Clicking that option will pop up the following screen:
 
-[[method-dropdown-and-dialog.png]]
+![](method-dropdown-and-dialog.png)
 
 The `move()` method takes an integer as parameter: the number of cells it will move. A negative value, such as -1, will make it move backwards.
 Let's make the rat move up and down. You can use `turn()` to rotate the rack clockwise. Greenfoot uses degrees (not radians), so 360 is a complete turn.
 
 > ![](https://github.com/iptp/CatsAndRats/wiki/images/rotation.gif)
-> **Figure**: some rotations and their corresponding angles
+>
+> **Figure**: a full rotation with the angle being displayed
