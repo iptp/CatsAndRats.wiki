@@ -18,7 +18,7 @@ Throughout this tutorial, we will create a cat-and-mouse simulation scenario tha
 
 
 
-## Creating your first scenario
+## Creating Your First Scenario
 
 Go to *Scenario* > *New Java Scenario...*, then choose where you want to create the scenario (for instance, in the My Documents folder), name it **CatsAndRats** and press *Create*. A folder with the same name will be created on the destination you chose. Now, download the (assets)[TODO] and place them directly into the *CatsAndRats/images* folder.
 
@@ -35,7 +35,7 @@ A **class** is a "blueprint" of an entity in our system. For instance, the Rat c
 
 
 
-## Modifying the sample world
+## Modifying the Sample World
 
 Every newly-created scenario has a class called MyWorld. First, let's change its background image. Right-click *MyWorld* on the class diagram, then click *Set image...* and choose *cell.png* from *Scenario images*. You'll notice that the cell grid doesn't fit properly in the world. That's because the cell image is 60 pixels tall, and the world's height (400) is not divisible by 60. To change the world's dimensions, double-click *MyWorld*
 
@@ -51,7 +51,7 @@ For now, we don't need to understand everything that's going on there. We are in
 
 The rest of the tutorial will use an 6 by 6 world, but you can use a different size if you wish.
 
-## Creating the Rat class
+## Creating the Rat Class
 
 Right-click *Actor*, then click *New subclass...*. Type **Rat** in the *New class name* field, and choose the rat.png image.
 
@@ -77,7 +77,6 @@ To make the rat move in other directions, we can use the `turn()` method. This m
 | Exercise
 |:---|
 | Call the `move()` method with different values. What happens if the rat is facing the world edge?
-|
 | Call the `turn()` method. Test with 0, 360, and some negative values. What happens if you call the `move()` method now?
 
 > ![](https://github.com/iptp/CatsAndRats/wiki/images/rotation.gif)
@@ -98,7 +97,7 @@ Another method we are going to use is `isAtEdge()`, that tells us if the actor's
 > **Figure**: the cells where isAtEdge() returns true.
 
 
-## Making the rat act
+## Making the Rat Move
 
 Double-click the Rat class. Like in the **MyWorld** class, Greenfoot has generates some dummy code. There are lots of things here, the unimportantant ones will be explained shortly.
 
