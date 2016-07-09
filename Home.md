@@ -64,7 +64,7 @@ Before starting to code the rat, let's learn some interface controls. To add an 
 
 If you right-click a rat and hover your mouse over *inherited from Actor*, you'll see a list of *methods* that all actors can use. The `void move(int)` makes the actor move forward. Clicking that option will pop up the following screen:
 
-> ![](https://github.com/iptp/CatsAndRats/wiki/images/method-dropdown.png)![][method-dialog]
+> ![][method-dropdown]![][method-dialog]
 >
 > **Figure**: The method dropdown list and the method call dialog.
 
