@@ -64,9 +64,12 @@ Before starting to code the rat, let's learn some interface controls. To add an 
 
 If you right-click a rat and hover your mouse over *inherited from Actor*, you'll see a list of *methods* that all actors can use. The `void move(int)` makes the actor move forward. Clicking that option will pop up the following screen:
 
-> ![](method-dropdown-and-dialog.png)![](double-image-test.png)
+> ![][method-dropdown]![][method-dialog]
 >
 > **Figure**: The method dropdown list and the method call dialog.
+
+[method-dropdown]: https://github.com/iptp/CatsAndRats/wiki/images/method-dropdown.png
+[method-dialog]:   https://github.com/iptp/CatsAndRats/wiki/images/method-dialog.png
 
 The `move()` method takes an integer as parameter: the number of cells the actor move. A negative value, such as -1, will make it move backwards.
 To make the rat move in other directions, we can use the `turn()` method. This method also takes an integer parameter: the angle.
