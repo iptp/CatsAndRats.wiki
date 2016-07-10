@@ -191,16 +191,16 @@ public void act()
 
 ## Variables
 
-A variable stores data of some type. To declare a variable, we use:
+A variable stores data of some type. To declare a variable:
 ```java
 type_of_variable name_of_variable;
 type_of_variable name_of_variable = some_value;
 ```
-For instance, to declare a variable called *speed* of type **int**eger, we do:
+For instance, to declare a variable called *speed* of type **int**eger,:
 ```java
 int speed;
 ```
-To initialize it 5 as soon as it is created, we do:
+To initialize it 5:
 ```java
 int speed = 5;
 ```
@@ -220,9 +220,10 @@ public void act()
 	// The value stored in x is copied to speed
 	speed = x;
 
-	x = 10; // We modified x, but speed is still 5
+	x = 1; // x is still 5; changing x won't change y
+	x = speed // x receives the value currently in speed, 5
 
-	// The result of the expression is assigned to the variable
+	// We can use mathemathical operations
 	speed = (11 - 5) / 6;
 
 	// Passing a variable as a parameter
@@ -231,12 +232,13 @@ public void act()
 ```
 
 In this tutorial we'll be dealing mostly with integers. They support the following operations:
+
 | Operator | Notes |
 |---|:---|
-| `a + b` | |
-| `a - b` | |
+| `a + b` | Addition. |
+| `a - b` | Subtraction. |
 | `a * b` | Multiplication. |
-| `a / b` | If a and b are integers, the result is rounded down to an integer. |
+| `a / b` | Division. If a and b are integers, the result is rounded down to an integer. |
 | `a % b` | The remainder of dividing a by b. |
 
 These operators have the same precedence as is normal math: multiplication, division and remainder come before addition and subtraction.
