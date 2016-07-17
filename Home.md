@@ -41,7 +41,7 @@ Click the [void move(int)][actor-move] method to call it.
 
 [actor-move]: http://www.greenfoot.org/files/javadoc/greenfoot/Actor.html#move(int)
 
-> ![][method-dialog.png]
+> ![](method-dialog.png)
 >
 > **Figure** The method call dialog.
 
@@ -67,7 +67,7 @@ Methods can take more than one parameter. One method that does so is [void setLo
 |:---|
 | Call the setLocation method. Try to figure out what coordinates correspond to the edges of the screen.
 
-[actor-setLocation]: http://www.greenfoot.org/files/javadoc/greenfoot/Actor.html#setLocation(int, int)
+[actor-setLocation]: http://www.greenfoot.org/files/javadoc/greenfoot/Actor.html#setLocation(int,%20int)
 
 #### Return Values
 
@@ -77,7 +77,7 @@ Call the [int getX()][actor-getX] method. This method returns the horizontal coo
 
 [actor-getX]: http://www.greenfoot.org/files/javadoc/greenfoot/Actor.html#getX()
 
-> ![][return-dialog.png]
+> ![](return-dialog.png)
 >
 > **Figure** The method return dialog.
 
