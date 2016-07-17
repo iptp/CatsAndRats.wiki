@@ -7,33 +7,32 @@ Download the CatsAndRats repository from [here](https://github.com/iptp/CatsAndR
 > **Figure** The main window.
 
 Here we can see the main elements of the Greenfoot interface:
-* The **world**, where we can see and interact with the scenario
+* The **world**, where we can see and interact with actors
 * The **execution controls**
 * The **class diagram**, that lists the scenarío's _classes_
 
 ## Classes, Subclasses and Objects
 
-In Java, a _class_ defines how a kind of object in our program behaves, describind what attributes and methods (things it can do) it has. For instance, Greenfoot's **Actor** class describes what actor objects can do, such as being placed in a world, moving, and turning.
+In Java, a _class_ defines how a kind of object in our program behaves. It describes what attributes it has and what things (methods) it can do. For instance, Greenfoot's **Actor** class describes what all actor objects can do, such as being placed in a world, moving, and turning.
 
-It is possible to specialize/extend a class. We call the specialized class a _subclass_ of the original one. For instance, the **Rat** class is a subclass of the **Actor** class. Because of that, rats can also be placed on a world, move, and turn, as they are also actors. The subclass relationship is indicated by arrows in the class diagram.
+It is possible to specialize/extend a class. We call the specialized class a _subclass_ of the original one. For instance, the **Rat** class is a subclass of the [Actor][actor-class] class. Because of that, rats can also be placed on the world, move, and turn, since rats are also actors. The subclass relationship is indicated by arrows in the class diagram.
+
+[actor-class]: http://www.greenfoot.org/files/javadoc/greenfoot/Actor.html
 
 ## Interacing with Actors
 
 ### Actor Creation, Repositioning and Removal
 
-To place an actor object in the world, right-click one of the subclasses of Actor, choose the first option (e.g. `new Rat()` for the rat class) and click somewhere in the world. To move an actor, click and drag it do a different position. Note that actors cannot be placed outside the world boundaries. To remove an actor, choose the red **Remove** option on the right-click menu.
+To place an actor object in the world, right-click one of the subclasses of **Actor**, choose the first option (`new Rat()` for the Rat class) and click somewhere in the world. To move an actor, click and drag it do a different position. To remove an actor, rick-click it and choose the red **Remove** option.
 
 | Exercise
 |:---|
 | Place at least one rat on the world.
-| Move (one of) the rat(s) around. What happens if you drag it outside the world boundaries?
-
+| Move (one of) the rat(s) around. What happens if try to you drag it outside the world boundaries?
 
 ### Methods
 
-Right-click a rat and hover your mouse over _inherited from [Actor][actor-class]_. This a list of some of the methods that actors can use. As the description implies, they come from the Actor class.
-
-[actor-class]: http://www.greenfoot.org/files/javadoc/greenfoot/Actor.html
+Right-click a rat and hover your mouse over _inherited from Actor_. This a list of some of the methods that actors can use. They code is inside the **Actor** class.
 
 #### Arguments
 
@@ -45,7 +44,7 @@ Click the [void move(int)][actor-move] method to call it.
 >
 > **Figure** The method call dialog.
 
-To call the _move()_ method, we have to pass it an integer. This is called a _parameter_. The type and amount of parameters is specified between parentheses after the method's name. In this case, _int_ is the way integers are called in Java.
+To call the _move()_ method, we have to pass it an integer. This is called a _parameter_. The type and amount of parameters is specified between parentheses after the method's name. In Java, integers are called _int_.
 
 | Exercise
 |:---|
@@ -86,7 +85,7 @@ This message tells us the result of the method call. On the yellow rectangle, we
 [actor-getY]: http://www.greenfoot.org/files/javadoc/greenfoot/Actor.html#getY()
 [actor-getRotation]: http://www.greenfoot.org/files/javadoc/greenfoot/Actor.html#getRotation()
 
-Finally, let's see [boolean isAtEdge()][actor-isAtEdge]. This method returns a _boolean_ value. A boolean is a logical value, it can either _true_ or _false_.
+Finally, let's see [boolean isAtEdge()][actor-isAtEdge]. This method returns a _boolean_. A boolean is a logical value, it can either _true_ or _false_.
 
 [actor-isAtEdge]: http://www.greenfoot.org/files/javadoc/greenfoot/Actor.html#isAtEdge()
 
@@ -96,12 +95,20 @@ Finally, let's see [boolean isAtEdge()][actor-isAtEdge]. This method returns a _
 
 #### World Methods
 
-Since the world is also an object of a class (in this case, the MyWorld class), it also has methods. Right-click an unoccupied space in the world and hover your mouse over _inherited from [World][world-class]_ to see the methods included in Greenfoot's World class. Let's try the [addObject(Actor, int, int)][world-addObject] method. The first argument is an Actor (or subclass) object, and the other two coordinates (the same as in [setLocation(int, int)][actor-setLocation])
+Since the world is also an object (in this case, the **MyWorld** class), it also has methods. Right-click an unoccupied space in the world and hover your mouse over _inherited from [World][world-class]_. Here, we have an alternate way of adding objects to the world: the [addObject(Actor, int, int)][world-addObject] method. The type of the first parameter is **Actor**, but all subclasses of **Actor** can be used as well. The second and third parameters are the coordinates where the actor will be placed. To create a new **Rat** object, write `new Rat()` as the first parameter.
 
 [world-class]: http://www.greenfoot.org/files/javadoc/greenfoot/World.html
 [world-addObject]: http://www.greenfoot.org/files/javadoc/greenfoot/World.html#addObject(greenfoot.Actor,%20int,%20int)
 
 ## Execution and the Act Method
+
+| Exercise
+|:---|
+| Call the [void act()][actor-act] method on a rat.
+| Press the **Act** button. What happens if there are many rats?
+| Press the **Play** button and tweak the **Speed** slider.
+
+As you can see, pressing the **Act** button will call the act method on all actors. The **Play** button calls act continuosly, making the game run, until **Pause** is pressed. The **Speed** slider can be used to control the speed of execution.
 
 TODO
 variables
