@@ -99,7 +99,7 @@ Finally, let's see [boolean isAtEdge()][actor-isAtEdge]. This method returns a _
 Since the world is also an object of a class (in this case, the MyWorld class), it also has methods. Right-click an unoccupied space in the world and hover your mouse over _inherited from [World][world-class]_ to see the methods included in Greenfoot's World class. Let's try the [addObject(Actor, int, int)][world-addObject] method. The first argument is an Actor (or subclass) object, and the other two coordinates (the same as in [setLocation(int, int)][actor-setLocation])
 
 [world-class]: http://www.greenfoot.org/files/javadoc/greenfoot/World.html
-[world-addObject]: http://www.greenfoot.org/files/javadoc/greenfoot/World.html#addObject(greenfoot.Actor, int, int)
+[world-addObject]: http://www.greenfoot.org/files/javadoc/greenfoot/World.html#addObject(greenfoot.Actor,%20int,%20int)
 
 ## Execution and the Act Method
 
